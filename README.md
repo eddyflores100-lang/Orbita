@@ -1,5 +1,9 @@
 # ÓRBITA — Property Content Engine
 
+**Caso de portafolio: transforma una galería de propiedad en material para presentar el inmueble.** Empieza inspeccionando los [assets de la propiedad de ejemplo](public/orbita/); son imágenes de demostración, no una propiedad anunciada para alquilar o vender. La salida de video tiene un modo de borrador para revisar el encuadre y otro final para preparar la publicación.
+
+Para una primera prueba de extremo a extremo, sigue la instalación local y usa el material de ejemplo. Antes de conectar un proveedor de video, comprueba sus requisitos y cuotas. Revisa la fidelidad de cada toma antes de mostrarla a un cliente; el movimiento generado no garantiza que todas las líneas y detalles arquitectónicos se conserven.
+
 Convierte fotos reales de una propiedad en **video cinematográfico generado por IA** (movimiento de cámara fotorrealista por difusión, image-to-video), música original multi-estilo, locución IA con ducking, tour 3D interactivo, micrositio publicable con QR y analítica.
 
 > Demo incluida: *Departamento 199 m² con Terraza · La Floresta, Quito* — 9 fotos generadas por IA, **100% limpias: sin marcas de agua ni marcas de terceros**.
